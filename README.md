@@ -11,9 +11,10 @@
 ---
 
 ### 🕵️‍♂️ Who Am I?
-I’m **Muhammad Faizan**, a frontend sorcerer from Pakistan, tearing through code to build the future. Enrolled in the **Governor Sindh's I.T Initiative**, I’m mastering **Cloud Computing**, **Generative AI**, and **Web 3.5**. My arsenal includes **Next.js**, **React+Vite**, **TypeScript**, **JavaScript**, **Python**, and slick front-end tools like **HTML** and **CSS**.
+I am Muhammad Faizan a passionate **MERN Stack Developer** currently enrolled in the **Governor Sindh’s IT Initiative** with a focus on Web Development and OpenAI Agent SDK. I have successfully completed the MERN Stack course at **Saylani Mass IT Training**, gaining a solid foundation in full-stack development.
+My skills include **HTML**, **CSS**, **JavaScript**, **TypeScript**, **React**, **Next.js**, **Node.js**, **Express**, and **Python**, with hands-on experience in **MongoDB**, **Supabase**, and **Firebase**. I also hold certification in Cyber Security & Ethical Hacking.
+I enjoy building secure, scalable, and responsive web applications and bring strong attention to detail with a typing speed of 50 WPM.
 
-At **S.M.I.T (Saylani Mass I.T. Training)**, I’m sharpening my skills in **Web & Mobile App Development** and **Python Web Mastery**. With a **Cyber Security & Ethical Hacking** cert, I code with a hacker’s mindset—secure and unstoppable. I type at **50 WPM**, turning ideas into reality at lightning speed. Ready to dominate the digital realm? Let’s roll! 💾
 
 ---
 
