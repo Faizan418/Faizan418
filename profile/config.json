@@ -1,0 +1,131 @@
+{
+  "username": "Faizan418",
+  "displayName": "FAIZAN",
+  "role": "MERN Stack Developer",
+  "location": "Karachi, Pakistan",
+  "avatarPath": "profile/avatar.jpg",
+  "bio": "Building fast, scalable full-stack web applications with MongoDB, Express, React, and Node.js.",
+  "socials": [
+    {
+      "id": "portfolio",
+      "label": "Portfolio",
+      "handle": "faizan-portfolio-woad.vercel.app",
+      "url": "https://faizan-portfolio-woad.vercel.app/",
+      "icon": "vercel"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@Faizan418",
+      "url": "https://github.com/Faizan418",
+      "icon": "github"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "Muhammad Faizan Soomro",
+      "url": "https://www.linkedin.com/in/muhammad-faizan-soomro-2541132b8/",
+      "icon": "linkedin"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@fazii.963",
+      "url": "https://instagram.com/fazii.963/",
+      "icon": "instagram"
+    },
+    {
+      "id": "x",
+      "label": "X",
+      "handle": "@mfaizan153945",
+      "url": "https://x.com/mfaizan153945/",
+      "icon": "x"
+    }
+  ],
+  "aboutCommits": [
+    {
+      "hash": "f418a01",
+      "branch": "HEAD -> main",
+      "date": "2026-present",
+      "message": "feat(core): MERN Stack Developer crafting full-stack web apps",
+      "detail": "Karachi, Pakistan | MongoDB, Express, React, Node.js"
+    },
+    {
+      "hash": "e9c21b4",
+      "branch": "origin/stack",
+      "date": "architecture",
+      "message": "perf(api): design clean REST APIs, auth flows & real-time UIs",
+      "detail": "Focused on responsive UX, modular state & reliable backends"
+    },
+    {
+      "hash": "a71d09f",
+      "branch": "tag: craft",
+      "date": "mindset",
+      "message": "chore(ship): turn complex ideas into fast, maintainable products",
+      "detail": "Always learning, shipping daily, and refining developer craft"
+    },
+    {
+      "hash": "3c8e512",
+      "branch": "tag: open",
+      "date": "status",
+      "message": "docs(hire): open to full-stack roles & impactful collaborations",
+      "detail": "Portfolio: faizan-portfolio-woad.vercel.app"
+    }
+  ],
+  "techStack": [
+    { "name": "MongoDB", "slug": "mongodb", "category": "Database", "level": 5 },
+    { "name": "Express.js", "slug": "express", "category": "Backend", "level": 5 },
+    { "name": "React", "slug": "react", "category": "Frontend", "level": 5 },
+    { "name": "Node.js", "slug": "nodedotjs", "category": "Runtime", "level": 5 },
+    { "name": "JavaScript", "slug": "javascript", "category": "Language", "level": 5 },
+    { "name": "Tailwind CSS", "slug": "tailwindcss", "category": "Styling", "level": 5 },
+    { "name": "Next.js", "slug": "nextdotjs", "category": "Framework", "level": 4 },
+    { "name": "Git", "slug": "git", "category": "VCS", "level": 4 },
+    { "name": "Postman", "slug": "postman", "category": "API", "level": 4 },
+    { "name": "Vercel", "slug": "vercel", "category": "Deploy", "level": 4 }
+  ],
+  "featuredProjects": [
+    {
+      "name": "FastroCab",
+      "repo": "FastroCab",
+      "tag": "MERN / Mobility",
+      "description": "Ride-booking & cab dispatch platform with real-time trip flow, driver-rider matching, and responsive booking dashboard.",
+      "stack": ["React", "Node.js", "Express", "MongoDB"],
+      "url": "https://github.com/Faizan418"
+    },
+    {
+      "name": "faiz-ai",
+      "repo": "faiz-ai",
+      "tag": "AI / Full-Stack",
+      "description": "Conversational AI assistant web app featuring streaming prompts, clean dark interface, and modern API integration.",
+      "stack": ["React", "Node.js", "AI API", "Tailwind"],
+      "url": "https://github.com/Faizan418"
+    },
+    {
+      "name": "Expense Tracker",
+      "repo": "Expense-Tracker",
+      "tag": "FinTech / MERN",
+      "description": "Personal finance manager to track income, categorize expenses, visualize spending trends, and manage budgets.",
+      "stack": ["MongoDB", "Express", "React", "Node.js"],
+      "url": "https://github.com/Faizan418"
+    },
+    {
+      "name": "Clinic Management System",
+      "repo": "Clinic-Management-System",
+      "tag": "HealthTech / Full-Stack",
+      "description": "End-to-end clinic operations suite for patient records, doctor scheduling, appointments, and billing workflows.",
+      "stack": ["React", "Express", "MongoDB", "Node.js"],
+      "url": "https://github.com/Faizan418"
+    }
+  ],
+  "terminal": {
+    "user": "faizan",
+    "host": "github",
+    "commands": [
+      "whoami --role \"MERN Stack Developer\" --loc \"Karachi, PK\"",
+      "git commit -m \"build: shipping clean code every day\"",
+      "npm run deploy --target production"
+    ],
+    "status": "READY // OPEN TO COLLABORATE"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "faizan418",
+  "version": "1.0.0",
+  "description": "Animated GitHub Profile README generator for Faizan418",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "generate": "node src/index.js",
+    "validate": "node src/validate.js",
+    "preview": "node src/preview.js",
+    "build": "npm run generate && npm run validate"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Faizan418/Faizan418.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Faizan418/Faizan418/issues"
+  },
+  "homepage": "https://github.com/Faizan418/Faizan418#readme",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "6.0.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.42.0",
+    "subset-font": "2.10.0"
+  }
+}
