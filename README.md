@@ -58,6 +58,6 @@
   <img alt="FAIZAN Animated Terminal Footer" src="./profile/cards/footer-dark.svg" width="100%" />
 </picture>
 
-_Displaying **Sample Data** until `GITHUB_TOKEN` is provided or GitHub Actions runs._
+_Live GitHub GraphQL stats updated automatically for **@Faizan418**._
 
 </div>
