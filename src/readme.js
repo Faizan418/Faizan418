@@ -1,9 +1,6 @@
 function pictureBlock(cardName, altText) {
-  return `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/${cardName}-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/${cardName}-light.svg" />
-  <img alt="${altText}" src="./profile/cards/${cardName}-dark.svg" width="100%" />
-</picture>`;
+  return `<img alt="${altText}" src="./profile/cards/${cardName}-dark.svg#gh-dark-mode-only" width="100%" />
+<img alt="${altText}" src="./profile/cards/${cardName}-light.svg#gh-light-mode-only" width="100%" />`;
 }
 
 export function generateReadme(config, ghData) {

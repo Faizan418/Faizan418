@@ -71,12 +71,28 @@ async function main() {
   }
 
   const readme = await fs.readFile(README_PATH, 'utf8');
-  const referenced = [...readme.matchAll(/\.\/profile\/cards\/([a-z0-9-]+\.svg)/gi)].map((m) => m[1]);
-  for (const ref of referenced) {
+  const referenced = [...readme.matchAll(/\.\/profile\/cards\/([a-z0-9-]+\.svg)(#gh-(?:dark|light)-mode-only)?/gi)];
+  const seenRefs = new Set();
+  for (const [, fileName, fragment] of referenced) {
+    seenRefs.add(fileName);
+    if (fileName.endsWith('-dark.svg') && fragment !== '#gh-dark-mode-only') {
+      allErrors.push(`README.md dark SVG missing #gh-dark-mode-only fragment: ${fileName}`);
+    }
+    if (fileName.endsWith('-light.svg') && fragment !== '#gh-light-mode-only') {
+      allErrors.push(`README.md light SVG missing #gh-light-mode-only fragment: ${fileName}`);
+    }
     try {
-      await fs.access(path.join(CARDS_DIR, ref));
+      await fs.access(path.join(CARDS_DIR, fileName));
     } catch {
-      allErrors.push(`README.md references missing SVG: ${ref}`);
+      allErrors.push(`README.md references missing SVG: ${fileName}`);
+    }
+  }
+  for (const card of EXPECTED_CARDS) {
+    for (const theme of ['dark', 'light']) {
+      const expected = `${card}-${theme}.svg`;
+      if (!seenRefs.has(expected)) {
+        allErrors.push(`README.md does not reference ${expected}`);
+      }
     }
   }
 
