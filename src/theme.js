@@ -12,6 +12,15 @@ export const themes = {
     sq2: '#8f0f1b',
     sq3: '#d41425',
     sq4: '#ff1f33',
+    portraitShades: [
+      '#3b080e',
+      '#660b15',
+      '#96101f',
+      '#c91629',
+      '#f0263b',
+      '#ff5c6d',
+      '#ff9ea8'
+    ],
     accent: '#ff2436',
     accentSoft: '#ff6673',
     accentMuted: '#a61724',
@@ -39,6 +48,15 @@ export const themes = {
     sq2: '#eb6c77',
     sq3: '#de2334',
     sq4: '#c70d1e',
+    portraitShades: [
+      '#47050c',
+      '#750915',
+      '#a80f20',
+      '#d61529',
+      '#f03246',
+      '#ff6b7a',
+      '#ffa3ad'
+    ],
     accent: '#d61324',
     accentSoft: '#a80c19',
     accentMuted: '#e05864',

@@ -37,6 +37,9 @@ function validateSvgContent(fileName, svg) {
   if (!svg.includes('@font-face')) {
     errors.push('Missing embedded @font-face');
   }
+  if (fileName.startsWith('header-') && svg.includes('<image')) {
+    errors.push('Header must not embed raw <image> element');
+  }
   // Check for unescaped ampersands outside XML entities
   const textWithoutStyle = svg.replace(/<style>[\s\S]*?<\/style>/g, '');
   if (/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)/.test(textWithoutStyle)) {

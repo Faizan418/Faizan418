@@ -48,11 +48,26 @@ const PIXEL_FONT = {
   ]
 };
 
-export async function renderHeaderCard(config, theme, avatarDataUri) {
+export async function renderHeaderCard(config, theme, portraitGrid) {
   const width = 880;
   const height = 260;
   const textSample = `${config.displayName} ${config.role} ${config.location} @${config.username} MERN STACK DEVELOPER`;
   const fontCss = await getEmbeddedFontCss(textSample);
+
+  // 40x40 contribution-square mosaic of the complete original photograph (person + background)
+  const cellStep = 4.3;
+  const cellSize = 3.5;
+  const portraitOriginX = 28;
+  const portraitOriginY = 44;
+  const center = (portraitGrid.gridSize - 1) / 2;
+  const portraitRects = portraitGrid.cells.map(({ x, y, shade }) => {
+    const px = (portraitOriginX + x * cellStep).toFixed(1);
+    const py = (portraitOriginY + y * cellStep).toFixed(1);
+    const fill = theme.portraitShades[shade];
+    const dist = Math.hypot(x - center, y - center);
+    const delay = (dist * 0.032).toFixed(2);
+    return `<rect class="sq-anim" x="${px}" y="${py}" width="${cellSize}" height="${cellSize}" rx="0.9" fill="${fill}" style="animation-delay:${delay}s" />`;
+  });
 
   // Background contribution square matrix (subtle decorative grid on right)
   const bgSquares = [];
@@ -136,9 +151,6 @@ export async function renderHeaderCard(config, theme, avatarDataUri) {
   `;
 
   const defs = `
-    <clipPath id="avatarClip">
-      <rect x="44" y="56" width="136" height="136" rx="22" />
-    </clipPath>
     <linearGradient id="hdrAccent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="${theme.sq4}" />
       <stop offset="100%" stop-color="${theme.sq2}" />
@@ -149,10 +161,9 @@ export async function renderHeaderCard(config, theme, avatarDataUri) {
     <rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="18" fill="${theme.cardBg}" stroke="${theme.border}" stroke-width="2" />
     <rect x="1" y="1" width="${width - 2}" height="4" rx="2" fill="url(#hdrAccent)" />
     ${bgSquares.join('\n    ')}
-    <rect x="38" y="50" width="148" height="148" rx="26" fill="${theme.surfaceBg}" stroke="${theme.accent}" stroke-width="2.5" />
-    <image href="${avatarDataUri}" x="44" y="56" width="136" height="136" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice" />
-    <rect x="156" y="172" width="18" height="18" rx="5" fill="${theme.cardBg}" />
-    <rect x="159" y="175" width="12" height="12" rx="3" fill="${theme.sq4}" />
+    <g aria-label="40x40 contribution square portrait">
+      ${portraitRects.join('\n      ')}
+    </g>
 
     ${pixelRects.join('\n    ')}
 

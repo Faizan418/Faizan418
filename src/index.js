@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { themes } from './theme.js';
-import { loadAvatarDataUri } from './utils.js';
+import { extractPortraitGrid } from './utils.js';
 import { fetchGitHubProfileData } from './github.js';
 import { renderHeaderCard } from './cards/header.js';
 import { renderAboutCard } from './cards/about.js';
@@ -27,15 +27,15 @@ async function main() {
   await fs.mkdir(CARDS_DIR, { recursive: true });
   await fs.mkdir(PREVIEW_DIR, { recursive: true });
 
-  const [avatarDataUri, ghData] = await Promise.all([
-    loadAvatarDataUri(config.avatarPath),
+  const [portraitGrid, ghData] = await Promise.all([
+    extractPortraitGrid(config.avatarPath, 40),
     fetchGitHubProfileData(config.username)
   ]);
 
   console.log(`[generate] GitHub data source: ${ghData.sourceLabel}`);
 
   const cardBuilders = [
-    ['header', (theme) => renderHeaderCard(config, theme, avatarDataUri)],
+    ['header', (theme) => renderHeaderCard(config, theme, portraitGrid)],
     ['about', (theme) => renderAboutCard(config, theme)],
     ['stack', (theme) => renderStackCard(config, theme)],
     ['stats', (theme) => renderStatsCard(config, theme, ghData)],

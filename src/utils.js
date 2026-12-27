@@ -92,14 +92,42 @@ export async function getEmbeddedFontCss(textSample) {
   return css;
 }
 
-export async function loadAvatarDataUri(avatarRelPath) {
+export async function extractPortraitGrid(avatarRelPath, gridSize = 40) {
   const absPath = path.resolve(ROOT_DIR, avatarRelPath);
-  const buffer = await sharp(absPath)
-    .resize(200, 200, { fit: 'cover', position: 'centre' })
-    .jpeg({ quality: 88, mozjpeg: true })
-    .toBuffer();
 
-  return `data:image/jpeg;base64,${buffer.toString('base64')}`;
+  // Fit the complete original photograph proportionally inside 40x40 without cropping or background removal
+  const { data } = await sharp(absPath)
+    .ensureAlpha()
+    .resize(gridSize, gridSize, {
+      fit: 'contain',
+      background: { r: 0, g: 0, b: 0, alpha: 0 },
+      kernel: 'lanczos3'
+    })
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+
+  const cells = [];
+  for (let y = 0; y < gridSize; y += 1) {
+    for (let x = 0; x < gridSize; x += 1) {
+      const idx = (y * gridSize + x) * 4;
+      const r = data[idx];
+      const g = data[idx + 1];
+      const b = data[idx + 2];
+      const a = data[idx + 3];
+
+      // Outside proportional image bounds (letterbox padding)
+      if (a < 128) {
+        continue;
+      }
+
+      const luma = 0.299 * r + 0.587 * g + 0.114 * b;
+      const norm = Math.min(1, Math.max(0, (luma - 12) / 238));
+      const shade = Math.min(6, Math.max(0, Math.floor(Math.pow(norm, 0.95) * 7)));
+      cells.push({ x, y, shade });
+    }
+  }
+
+  return { gridSize, cells };
 }
 
 export function getSimpleIcon(slug) {
