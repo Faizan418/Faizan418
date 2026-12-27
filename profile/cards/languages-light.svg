@@ -83,7 +83,7 @@
     
       <g>
         <text x="32" y="115" font-size="12.5" font-weight="700" fill="#1c120f">JavaScript</text>
-        <text x="206" y="115" text-anchor="end" font-size="12" font-weight="400" fill="#4d3b34">22.2%</text>
+        <text x="206" y="115" text-anchor="end" font-size="12" font-weight="400" fill="#4d3b34">22.3%</text>
         <rect class="sq-anim" x="230" y="102" width="17" height="17" rx="3.5" fill="#eb6c77" style="animation-delay:0.06s" />
         <rect class="sq-anim" x="252" y="102" width="17" height="17" rx="3.5" fill="#eb6c77" style="animation-delay:0.08s" />
         <rect class="sq-anim" x="274" y="102" width="17" height="17" rx="3.5" fill="#c70d1e" style="animation-delay:0.10s" />
