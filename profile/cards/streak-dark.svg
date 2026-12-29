@@ -58,8 +58,8 @@
 
     <rect x="312" y="68" width="256" height="74" rx="10" fill="#1b120f" stroke="#ff2436" stroke-width="1.5" />
     <text x="440" y="90" text-anchor="middle" font-size="11" font-weight="700" fill="#ff2436">Current Streak</text>
-    <text x="440" y="117" text-anchor="middle" font-size="22" font-weight="700" fill="#f7f1ee">1 days</text>
-    <text x="440" y="133" text-anchor="middle" font-size="10" font-weight="400" fill="#8a746b">2026-12-27 -&gt; 2026-12-27</text>
+    <text x="440" y="117" text-anchor="middle" font-size="22" font-weight="700" fill="#f7f1ee">0 days</text>
+    <text x="440" y="133" text-anchor="middle" font-size="10" font-weight="400" fill="#8a746b">No active streak</text>
 
     <rect x="592" y="68" width="256" height="74" rx="10" fill="#1b120f" stroke="#30201b" stroke-width="1" />
     <text x="720" y="90" text-anchor="middle" font-size="11" font-weight="400" fill="#c7b5ad">Longest Streak</text>
@@ -243,5 +243,6 @@
     <rect class="" x="776" y="248" width="24" height="11" rx="2.5" fill="#1e1411" style="" />
     <rect class="sq-anim" x="807" y="158" width="24" height="11" rx="2.5" fill="#ff1f33" style="animation-delay:0.63s" />
     <rect class="" x="807" y="173" width="24" height="11" rx="2.5" fill="#1e1411" style="" />
+    <rect class="" x="807" y="188" width="24" height="11" rx="2.5" fill="#1e1411" style="" />
   
 </svg>
