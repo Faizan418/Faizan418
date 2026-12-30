@@ -244,5 +244,6 @@
     <rect class="sq-anim" x="807" y="158" width="24" height="11" rx="2.5" fill="#c70d1e" style="animation-delay:0.63s" />
     <rect class="" x="807" y="173" width="24" height="11" rx="2.5" fill="#e4d7d1" style="" />
     <rect class="" x="807" y="188" width="24" height="11" rx="2.5" fill="#e4d7d1" style="" />
+    <rect class="" x="807" y="203" width="24" height="11" rx="2.5" fill="#e4d7d1" style="" />
   
 </svg>
